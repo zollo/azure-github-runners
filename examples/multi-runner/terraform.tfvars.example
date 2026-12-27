@@ -1,0 +1,7 @@
+subscription_id             = "00000000-0000-0000-0000-000000000000"
+github_app_id               = "123456"
+github_app_private_key_file = "github-app.pem"
+repository_allow_list       = ["owner/repository"]
+
+# Better set as TF_VAR_webhook_secret. Create one with: openssl rand -hex 32
+# webhook_secret = ""

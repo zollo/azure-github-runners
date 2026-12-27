@@ -1,0 +1,23 @@
+name: Release
+
+# Pushing a tag such as v1.0.0 publishes the Function App package, for use as
+# functions_package = { url = ... }.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python scripts/build_functions.py
+      - run: gh release create "$GITHUB_REF_NAME" dist/functions.zip --generate-notes --verify-tag
+        env:
+          GH_TOKEN: ${{ github.token }}
