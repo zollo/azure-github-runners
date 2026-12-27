@@ -1,5 +1,6 @@
 # Ephemeral Spot runners for the repositories where the GitHub App is installed.
-# Costs almost nothing while no jobs run.
+# While no jobs run, the main cost is the base price of Service Bus Standard,
+# about 10 USD a month.
 
 terraform {
   required_version = ">= 1.11"
