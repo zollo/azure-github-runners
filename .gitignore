@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+crash.log
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+local.settings.json
+# Consumers lock providers, a module doesn't.
+.terraform.lock.hcl

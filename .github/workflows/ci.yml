@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: functions/requirements*.txt
+      - run: pip install -r functions/requirements-dev.txt
+      - run: ruff check . && ruff format --check .
+        working-directory: functions
+      - run: pytest
+        working-directory: functions
+      - run: (echo '#!/bin/bash'; cat functions/ghrunners/bootstrap.sh) | shellcheck --exclude=SC2154 -
+      - run: python scripts/build_functions.py
+
+  terraform:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_wrapper: false
+      - run: terraform fmt -check -recursive
+      - run: terraform init && terraform validate && terraform test
+      - run: |
+          for example in examples/*/; do
+            terraform -chdir="$example" init
+            terraform -chdir="$example" validate
+          done
