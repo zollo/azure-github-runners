@@ -1,0 +1,39 @@
+# Documentation site, built with Retype (https://retype.com).
+#   npm install --global retypeapp@4.6.0
+#   retype start docs --pro
+
+input: .
+output: ../site
+url: https://zollo.github.io/azure-github-runners/
+
+branding:
+  title: GitHub Runners on Azure
+  logo: static/logo.svg
+  logoDark: static/logo.svg
+favicon: static/logo.svg
+
+meta:
+  title: " | GitHub Runners on Azure"
+
+edit:
+  repo: https://github.com/zollo/azure-github-runners/edit/
+  base: docs
+
+links:
+  - text: GitHub
+    link: https://github.com/zollo/azure-github-runners
+    icon: mark-github
+
+# These need a Pro key. The free community key for github.io sites, set in
+# .github/workflows/docs.yml, has them.
+theme:
+  base:
+    base-color: "#0b61b5"
+  dark:
+    base-color: "#4ea3f0"
+nav:
+  mode: stack
+toc:
+  depth: 2-3
+backlinks:
+  enabled: false

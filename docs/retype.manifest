@@ -1,0 +1,154 @@
+{
+  "version": "4.6.0",
+  "created": "2026-12-28T15:31:15Z",
+  "files": [
+    {
+      "path": ".nojekyll"
+    },
+    {
+      "path": "404.html"
+    },
+    {
+      "path": "aws-comparison.md"
+    },
+    {
+      "path": "aws-comparison/index.html"
+    },
+    {
+      "path": "getting-started.md"
+    },
+    {
+      "path": "getting-started/index.html"
+    },
+    {
+      "path": "guides/github-enterprise.md"
+    },
+    {
+      "path": "guides/github-enterprise/index.html"
+    },
+    {
+      "path": "guides/labels.md"
+    },
+    {
+      "path": "guides/labels/index.html"
+    },
+    {
+      "path": "guides/networking.md"
+    },
+    {
+      "path": "guides/networking/index.html"
+    },
+    {
+      "path": "guides/pools.md"
+    },
+    {
+      "path": "guides/pools/index.html"
+    },
+    {
+      "path": "guides/software.md"
+    },
+    {
+      "path": "guides/software/index.html"
+    },
+    {
+      "path": "guides/virtual-machines.md"
+    },
+    {
+      "path": "guides/virtual-machines/index.html"
+    },
+    {
+      "path": "how-it-works.md"
+    },
+    {
+      "path": "how-it-works/index.html"
+    },
+    {
+      "path": "index.html"
+    },
+    {
+      "path": "index.md"
+    },
+    {
+      "path": "llms.txt"
+    },
+    {
+      "path": "operations.md"
+    },
+    {
+      "path": "operations/index.html"
+    },
+    {
+      "path": "reference.md"
+    },
+    {
+      "path": "reference/index.html"
+    },
+    {
+      "path": "resources/css/retype.css"
+    },
+    {
+      "path": "resources/fonts/Inter-italic-latin-var.woff2"
+    },
+    {
+      "path": "resources/fonts/Inter-roman-latin-var.woff2"
+    },
+    {
+      "path": "resources/js/config.js"
+    },
+    {
+      "path": "resources/js/instagram.js"
+    },
+    {
+      "path": "resources/js/lunr.js"
+    },
+    {
+      "path": "resources/js/mermaid.js"
+    },
+    {
+      "path": "resources/js/prism.js"
+    },
+    {
+      "path": "resources/js/retype.js"
+    },
+    {
+      "path": "resources/js/search.json"
+    },
+    {
+      "path": "resources/lunr.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/mermaid.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/prism.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/retype.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/retype.LICENSE.txt"
+    },
+    {
+      "path": "robots.txt"
+    },
+    {
+      "path": "security.md"
+    },
+    {
+      "path": "security/index.html"
+    },
+    {
+      "path": "sitemap.xml"
+    },
+    {
+      "path": "static/logo.svg"
+    },
+    {
+      "path": "static/site.css"
+    },
+    {
+      "path": "static/timeline.css",
+      "old": true
+    }
+  ]
+}

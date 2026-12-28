@@ -6,6 +6,7 @@
 *.tfplan
 crash.log
 dist/
+/site/
 .venv/
 __pycache__/
 .pytest_cache/
