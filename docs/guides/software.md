@@ -1,3 +1,8 @@
+---
+icon: package
+order: 20
+---
+
 # Customize the software
 
 Runners start from Ubuntu 24.04. On first boot, the VM installs Docker, `git`,
@@ -78,10 +83,10 @@ module "runners" {
 `image_access` lets the control plane read the image. The module doesn't build
 images for you.
 
-!!! warning "Keep the runner up to date"
-
-    GitHub stops giving jobs to runners that are too old. Rebuild the image
-    regularly.
+!!!warning Keep the runner up to date
+GitHub stops giving jobs to runners that are too old. Rebuild the image
+regularly.
+!!!
 
 ## Leave out Docker
 

@@ -1,0 +1,68 @@
+/* Timeline on the home page. Amber is a waiting job, blue is a VM that exists.
+   The logo uses the same colors. */
+.ghr-timeline {
+  --ghr-wait: #f2a900;
+  --ghr-vm: #1573cf;
+  --ghr-job: #0b3f78;
+  --ghr-rule: #c9d6e4;
+  margin: 2.5rem 0;
+}
+
+.dark .ghr-timeline {
+  --ghr-vm: #2f8fe8;
+  --ghr-job: #bfe0ff;
+  --ghr-rule: #33465c;
+}
+
+.ghr-timeline svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ghr-timeline text {
+  fill: currentColor;
+  font-size: 15px;
+}
+
+.ghr-timeline .rule { stroke: var(--ghr-rule); stroke-width: 1; }
+.ghr-timeline .wait { fill: var(--ghr-wait); }
+.ghr-timeline .vm { fill: var(--ghr-vm); }
+.ghr-timeline .job { fill: var(--ghr-job); }
+
+.ghr-timeline figcaption {
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.ghr-key {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 0.35em;
+  border-radius: 0.2em;
+  vertical-align: -0.05em;
+}
+
+.ghr-key--wait { background: var(--ghr-wait); }
+.ghr-key--vm { background: var(--ghr-vm); }
+.ghr-key--job { background: var(--ghr-job); }
+.ghr-key-item { margin-right: 1.4em; white-space: nowrap; }
+
+/* The drawing shrinks with the screen, its labels shouldn't */
+@media (max-width: 45em) {
+  .ghr-timeline text { font-size: 26px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ghr-timeline .lanes { animation: ghr-play 1.8s ease-out both; }
+}
+
+@keyframes ghr-play {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+/* Lets long setting names in headings wrap on phones */
+h2 code { overflow-wrap: anywhere; }

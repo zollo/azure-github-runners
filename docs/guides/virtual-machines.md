@@ -1,3 +1,8 @@
+---
+icon: server
+order: 50
+---
+
 # Pick VM sizes and Spot
 
 ## Sizes
@@ -26,11 +31,11 @@ regular VM. If nothing works, the job goes back to the queue.
 | Regular only | `spot = false` |
 | A price limit | `spot_max_price`, in USD per hour |
 
-!!! warning
-
-    Azure can take a Spot VM back at any time. The job on it then fails and has to
-    be started again. Use `spot = false` for long jobs, and for jobs that must
-    not stop halfway, such as deployments.
+!!!warning
+Azure can take a Spot VM back at any time. The job on it then fails and has to
+be started again. Use `spot = false` for long jobs, and for jobs that must
+not stop halfway, such as deployments.
+!!!
 
 ## Arm
 

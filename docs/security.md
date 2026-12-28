@@ -1,3 +1,9 @@
+---
+label: Security
+icon: shield-lock
+order: 60
+---
+
 # Security
 
 ## Public repositories

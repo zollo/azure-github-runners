@@ -1,3 +1,9 @@
+---
+label: Get started
+icon: rocket
+order: 90
+---
+
 # Get started
 
 This deploys the [default example](https://github.com/zollo/azure-github-runners/tree/main/examples/default):
@@ -18,11 +24,11 @@ You need:
   `az functionapp list-flexconsumption-locations`. The example uses `eastus2`.
 - Enough quota in that region for the VM sizes, including Spot cores
 
-!!! danger "Public repositories"
-
-    A pull request from a fork can run its code on your runners. Before you
-    install the App on a public repository, read
-    [Public repositories](security.md#public-repositories).
+!!!danger Public repositories
+A pull request from a fork can run its code on your runners. Before you
+install the App on a public repository, read
+[Public repositories](security.md#public-repositories).
+!!!
 
 ## 1. Create a GitHub App
 
@@ -92,7 +98,7 @@ status 200. If it doesn't, see [Troubleshooting](operations.md#troubleshooting).
 
 Add this workflow to one of the repositories, and start it from the Actions tab:
 
-```yaml title=".github/workflows/runner-test.yml"
+```yaml .github/workflows/runner-test.yml
 name: Runner test
 on: workflow_dispatch
 

@@ -1,3 +1,8 @@
+---
+icon: globe
+order: 40
+---
+
 # Set up networking
 
 Runners only make outbound connections: to GitHub, and to whatever your jobs

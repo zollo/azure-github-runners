@@ -93,11 +93,11 @@ pip install -r functions/requirements-dev.txt
 terraform init && terraform test
 ```
 
-The documentation is in [docs](docs), built with [Zensical](https://zensical.org).
+The documentation is in [docs](docs), built with [Retype](https://retype.com).
 Changed inputs and outputs also go in `docs/reference.md`, which CI checks:
 
 ```sh
-pip install -r docs/requirements.txt
 python scripts/check_docs.py
-zensical serve
+npm install --global retypeapp@4.6.0
+retype start docs --pro
 ```

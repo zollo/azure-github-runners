@@ -1,3 +1,9 @@
+---
+label: Compared to the AWS module
+icon: git-compare
+order: 30
+---
+
 # Compared to the AWS module
 
 GitHub Runners on Azure is modelled on

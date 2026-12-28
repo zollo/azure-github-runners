@@ -1,3 +1,8 @@
+---
+icon: organization
+order: 10
+---
+
 # Use GitHub Enterprise
 
 For GitHub Enterprise Server, set both URLs:

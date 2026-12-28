@@ -1,3 +1,8 @@
+---
+icon: stopwatch
+order: 30
+---
+
 # Keep runners ready
 
 Creating a VM takes time. A pool keeps idle runners waiting, so that jobs can
@@ -32,10 +37,10 @@ The pool is filled up every five minutes (`pool_schedule`), and never beyond
 `maximum_count`. When a job takes a runner from the pool, a new one replaces it the
 next time.
 
-!!! note "Pool runners cost money while they wait"
-
-    An idle VM is billed like a busy one. Check the hours and the time zone
-    before you deploy a pool.
+!!!info Pool runners cost money while they wait
+An idle VM is billed like a busy one. Check the hours and the time zone
+before you deploy a pool.
+!!!
 
 A pool for repository runners serves one repository. To cover several, use
 organization runners.

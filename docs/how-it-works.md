@@ -1,3 +1,9 @@
+---
+label: How it works
+icon: workflow
+order: 80
+---
+
 # How it works
 
 Two Function Apps form the control plane. One receives webhooks from GitHub, the

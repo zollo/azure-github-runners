@@ -1,3 +1,8 @@
+---
+icon: tag
+order: 60
+---
+
 # Choose which jobs run where
 
 Each entry in `runner_configs` is one kind of runner. The labels in a job's
@@ -44,12 +49,12 @@ its labels. If `large` were your only configuration, a job with
 
 With `exact_label_match = true`, a VM starts only for jobs that name every label.
 
-!!! note
-
-    This controls which jobs start a VM. GitHub itself still gives any fitting
-    job to any idle runner, so a job for `small` can end up on a `large` VM that
-    is just coming online. [Job retry](../how-it-works.md#when-jobs-have-to-wait)
-    then starts another VM for the job that lost its place.
+!!!info
+This controls which jobs start a VM. GitHub itself still gives any fitting
+job to any idle runner, so a job for `small` can end up on a `large` VM that
+is just coming online. [Job retry](../how-it-works.md#when-jobs-have-to-wait)
+then starts another VM for the job that lost its place.
+!!!
 
 ## Limit who can start runners
 

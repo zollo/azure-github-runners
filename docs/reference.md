@@ -1,3 +1,9 @@
+---
+label: Reference
+icon: list-unordered
+order: 40
+---
+
 # Reference
 
 Inputs and outputs of the Terraform module. It needs Terraform 1.11 or newer and

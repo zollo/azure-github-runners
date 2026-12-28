@@ -1,16 +1,18 @@
 ---
-title: Home
-hide:
-  - navigation
-  - toc
+label: Home
+icon: home
+order: 100
+layout: central
+meta:
+  title: GitHub Runners on Azure, a Terraform module for GitHub Actions
+  description: Terraform module that runs GitHub Actions jobs on Azure VMs, one VM per job, scaling down to zero.
 ---
 
 # GitHub Runners on Azure
 
-<p class="ghr-lead">A Terraform module that starts an Azure VM for each queued GitHub Actions job and deletes it when the job is done.</p>
+A Terraform module that starts an Azure VM for each queued GitHub Actions job and deletes it when the job is done.
 
-[Get started](getting-started.md){ .md-button .md-button--primary }
-[How it works](how-it-works.md){ .md-button }
+[!button Get started](getting-started.md) [!button variant="light" text="How it works"](how-it-works.md)
 
 <figure class="ghr-timeline">
 <svg viewBox="0 0 960 206" role="img" aria-label="Timeline of four jobs. Each job waits briefly, a VM starts for it, the job runs, and the VM is deleted. Between jobs there are no VMs.">
@@ -45,11 +47,11 @@ Illustration, not to scale.
 </figcaption>
 </figure>
 
-!!! warning "Not yet proven on Azure"
-
-    The module passes its unit tests and mocked Terraform tests, but nobody has
-    deployed it to a real subscription yet. Try it in a test subscription first,
-    and [report what breaks](https://github.com/zollo/azure-github-runners/issues).
+!!!warning Not yet proven on Azure
+The module passes its unit tests and mocked Terraform tests, but nobody has
+deployed it to a real subscription yet. Try it in a test subscription first,
+and [report what breaks](https://github.com/zollo/azure-github-runners/issues).
+!!!
 
 ## What you get
 

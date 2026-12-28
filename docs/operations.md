@@ -1,3 +1,9 @@
+---
+label: Operations
+icon: pulse
+order: 50
+---
+
 # Operations
 
 ## Logs
