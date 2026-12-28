@@ -12,7 +12,7 @@ meta:
 
 A Terraform module that starts an Azure VM for each queued GitHub Actions job and deletes it when the job is done.
 
-[!button Get started](getting-started.md) [!button variant="light" text="How it works"](how-it-works.md)
+[!button variant="base" text="Get started"](getting-started.md) [!button variant="light" text="How it works"](how-it-works.md)
 
 <figure class="ghr-timeline">
 <svg viewBox="0 0 960 206" role="img" aria-label="Timeline of four jobs. Each job waits briefly, a VM starts for it, the job runs, and the VM is deleted. Between jobs there are no VMs.">

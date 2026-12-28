@@ -29,7 +29,6 @@ links:
 theme:
   base:
     base-color: "#0b61b5"
-    primary: "#0b61b5"
   dark:
     base-color: "#4ea3f0"
 nav:
