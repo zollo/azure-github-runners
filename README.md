@@ -1,4 +1,6 @@
-# azure-github-runners
+# GitHub Runners on Azure
+
+**[Documentation](https://zollo.github.io/azure-github-runners/)**
 
 Terraform module for self-hosted GitHub Actions runners on Azure VMs that scale
 with your jobs, down to zero. It is the Azure counterpart of
@@ -60,8 +62,9 @@ right to assign roles (Owner, or Contributor with User Access Administrator).
 4. Use it: `runs-on: [self-hosted, linux, x64]`.
 
 The [multi-runner example](examples/multi-runner) has two kinds of runners, a
-pool during office hours, and a NAT gateway. All settings are described in
-[variables.tf](variables.tf).
+pool during office hours, and a NAT gateway. The
+[reference](https://zollo.github.io/azure-github-runners/reference/) describes all
+settings.
 
 ## Security
 
@@ -88,4 +91,13 @@ labels, and shipping logs from the runner VMs.
 pip install -r functions/requirements-dev.txt
 (cd functions && ruff check . && ruff format --check . && pytest)
 terraform init && terraform test
+```
+
+The documentation is in [docs](docs), built with [Zensical](https://zensical.org).
+Changed inputs and outputs also go in `docs/reference.md`, which CI checks:
+
+```sh
+pip install -r docs/requirements.txt
+python scripts/check_docs.py
+zensical serve
 ```
